@@ -1,0 +1,21 @@
+Name,Email,Password,Role
+Admin,admin@mail.com,123456,ADMIN
+Librarian,librarian@mail.com,123456,LIBRARIAN
+Alice Smith,alice.smith@mail.com,123456,LIBRARIAN
+Bob Johnson,bob.johnson@mail.com,123456,LIBRARIAN
+Carol Williams,carol.williams@mail.com,123456,LIBRARIAN
+User,user@mail.com,123456,DEFAULTUSER
+David Brown,david.brown@mail.com,123456,DEFAULTUSER
+Emily Davis,emily.davis@mail.com,123456,DEFAULTUSER
+Frank Miller,frank.miller@mail.com,123456,DEFAULTUSER
+Grace Taylor,grace.taylor@mail.com,123456,DEFAULTUSER
+Henry Anderson,henry.anderson@mail.com,123456,DEFAULTUSER
+Isabella Thomas,isabella.thomas@mail.com,123456,DEFAULTUSER
+Jack Jackson,jack.jackson@mail.com,123456,DEFAULTUSER
+Karen White,karen.white@mail.com,123456,DEFAULTUSER
+Liam Harris,liam.harris@mail.com,123456,DEFAULTUSER
+Mia Martin,mia.martin@mail.com,123456,DEFAULTUSER
+Noah Thompson,noah.thompson@mail.com,123456,DEFAULTUSER
+Olivia Garcia,olivia.garcia@mail.com,123456,DEFAULTUSER
+Paul Martinez,paul.martinez@mail.com,123456,DEFAULTUSER
+Quinn Robinson,quinn.robinson@mail.com,123456,DEFAULTUSER

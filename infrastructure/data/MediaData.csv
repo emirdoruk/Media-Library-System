@@ -1,0 +1,159 @@
+Name,Year,Score,Genres,Extra,Type
+Dune,1965,4.8,Sci-Fi|Adventure,Frank Herbert,BOOK
+Earthsea,1968,4.7,Fantasy|Adventure,Ursula K. Le Guin,BOOK
+The Lord of the Rings,1954,4.9,Fantasy|Adventure,J.R.R. Tolkien,BOOK
+Good Omens,1990,4.6,Fantasy|Comedy,Terry Pratchett,BOOK
+All Tomorrows,2006,4.3,Sci-Fi|Speculative,C.M. Kosemen,BOOK
+Twilight,2005,2.4,Romance|Fantasy,Stephenie Meyer,BOOK
+Fifty Shades of Grey,2011,1.8,Romance|Erotica,E.L. James,BOOK
+The Da Vinci Code,2003,3.2,Mystery|Thriller,Dan Brown,BOOK
+Eragon,2003,3.0,Fantasy|Adventure,Christopher Paolini,BOOK
+Left Behind,1995,2.1,Fiction|Religious,Tim LaHaye,BOOK
+The Host,2008,2.7,Sci-Fi|Romance,Stephenie Meyer,BOOK
+Allegiant,2013,2.5,Sci-Fi|Dystopian,Veronica Roth,BOOK
+Cross,2006,2.8,Mystery|Thriller,James Patterson,BOOK
+The Shack,2007,2.9,Fiction|Religious,William P. Young,BOOK
+Atlas Shrugged,1957,2.5,Philosophical|Fiction,Ayn Rand,BOOK
+Breaking Dawn,2008,2.3,Romance|Fantasy,Stephenie Meyer,BOOK
+New Moon,2006,2.2,Romance|Fantasy,Stephenie Meyer,BOOK
+Eclipse,2007,2.4,Romance|Fantasy,Stephenie Meyer,BOOK
+The Roommate,2020,3.1,Romance,Rosie Danan,BOOK
+The Mister,2019,1.9,Romance,E.L. James,BOOK
+A Little Life,2015,3.9,Drama,Hanya Yanagihara,BOOK
+1984,1949,4.8,Sci-Fi|Dystopian,George Orwell,BOOK
+Fahrenheit 451,1953,4.5,Sci-Fi|Dystopian,Ray Bradbury,BOOK
+Brave New World,1932,4.6,Sci-Fi|Dystopian,Aldous Huxley,BOOK
+The Catcher in the Rye,1951,3.8,Fiction|Drama,J.D. Salinger,BOOK
+To Kill a Mockingbird,1960,4.9,Fiction|Drama,Harper Lee,BOOK
+The Great Gatsby,1925,4.2,Fiction|Classic,F. Scott Fitzgerald,BOOK
+Moby Dick,1851,3.5,Adventure|Classic,Herman Melville,BOOK
+War and Peace,1869,4.4,Historical|Classic,Leo Tolstoy,BOOK
+Pride and Prejudice,1813,4.6,Romance|Classic,Jane Austen,BOOK
+Crime and Punishment,1866,4.8,Psychological|Classic,Fyodor Dostoevsky,BOOK
+The Odyssey,800,4.4,Epic|Poetry,Homer,BOOK
+Hamlet,1603,4.9,Tragedy|Play,William Shakespeare,BOOK
+Don Quixote,1605,4.3,Adventure|Classic,Miguel de Cervantes,BOOK
+The Divine Comedy,1320,4.5,Epic|Poetry,Dante Alighieri,BOOK
+The Brothers Karamazov,1880,4.9,Philosophical|Classic,Fyodor Dostoevsky,BOOK
+Les Miserables,1862,4.7,Historical|Drama,Victor Hugo,BOOK
+The Picture of Dorian Gray,1890,4.5,Gothic|Philosophical,Oscar Wilde,BOOK
+Dracula,1897,4.3,Gothic|Horror,Bram Stoker,BOOK
+Frankenstein,1818,4.4,Sci-Fi|Horror,Mary Shelley,BOOK
+The Alchemist,1988,3.6,Fantasy|Philosophical,Paulo Coelho,BOOK
+The Little Prince,1943,4.8,Fantasy|Classic,Antoine de Saint-Exupery,BOOK
+Animal Farm,1945,4.7,Political|Satire,George Orwell,BOOK
+Catch-22,1961,4.6,Satire|Historical,Joseph Heller,BOOK
+The Grapes of Wrath,1939,4.5,Fiction|Classic,John Steinbeck,BOOK
+The Old Man and the Sea,1952,4.2,Fiction|Classic,Ernest Hemingway,BOOK
+A Tale of Two Cities,1859,4.5,Historical|Classic,Charles Dickens,BOOK
+The Stranger,1942,4.4,Philosophical|Fiction,Albert Camus,BOOK
+The Metamorphosis,1915,4.5,Surreal|Fiction,Franz Kafka,BOOK
+The Stand,1978,4.7,Horror|Post-Apocalyptic,Stephen King,BOOK
+The Shining,1977,4.8,Horror|Thriller,Stephen King,BOOK
+It,1986,4.5,Horror|Thriller,Stephen King,BOOK
+A Game of Thrones,1996,4.9,Fantasy|Epic,George R.R. Martin,BOOK
+The Name of the Wind,2007,4.8,Fantasy|Adventure,Patrick Rothfuss,BOOK
+Mistborn,2006,4.7,Fantasy|Magic,Brandon Sanderson,BOOK
+The Eye of the World,1990,4.6,Fantasy|Epic,Robert Jordan,BOOK
+Foundation,1951,4.7,Sci-Fi|Classic,Isaac Asimov,BOOK
+Neuromancer,1984,4.5,Sci-Fi|Cyberpunk,William Gibson,BOOK
+The Martian,2011,4.8,Sci-Fi|Survival,Andy Weir,BOOK
+Project Hail Mary,2021,4.9,Sci-Fi|Adventure,Andy Weir,BOOK
+The Matrix,1999,4.8,Sci-Fi|Action,Wachowski Sisters,FILM
+The Room,2003,1.2,Drama|Romance,Tommy Wiseau,FILM
+Battlefield Earth,2000,1.5,Sci-Fi|Action,Roger Christian,FILM
+Cats,2019,1.4,Musical|Fantasy,Tom Hooper,FILM
+Son of the Mask,2005,1.6,Comedy|Family,Lawrence Guterman,FILM
+Epic Movie,2007,1.2,Comedy|Parody,Jason Friedberg,FILM
+Disaster Movie,2008,1.1,Comedy|Parody,Jason Friedberg,FILM
+Jack and Jill,2011,1.7,Comedy,Dennis Dugan,FILM
+Gigli,2003,1.6,Comedy|Romance,Martin Brest,FILM
+Batman and Robin,1997,2.4,Action|Sci-Fi,Joel Schumacher,FILM
+Catwoman,2004,1.9,Action|Crime,Pitof,FILM
+The Last Airbender,2010,1.8,Action|Adventure,M. Night Shyamalan,FILM
+Dragonball Evolution,2009,1.3,Action|Adventure,James Wong,FILM
+Morbius,2022,2.2,Action|Sci-Fi,Daniel Espinosa,FILM
+Madame Web,2024,1.8,Action|Sci-Fi,S.J. Clarkson,FILM
+Sharknado,2013,2.5,Horror|Comedy,Anthony C. Ferrante,FILM
+Birdemic,2010,1.1,Horror|Thriller,James Nguyen,FILM
+Troll 2,1990,1.5,Horror|Comedy,Claudio Fragasso,FILM
+Foodfight,2012,1.2,Animation|Comedy,Lawrence Kasanoff,FILM
+Interstellar,2014,4.9,Sci-Fi|Drama,Christopher Nolan,FILM
+The Godfather,1972,5.0,Crime|Drama,Francis Ford Coppola,FILM
+Pulp Fiction,1994,4.9,Crime|Thriller,Quentin Tarantino,FILM
+Inception,2010,4.8,Sci-Fi|Thriller,Christopher Nolan,FILM
+Fight Club,1999,4.8,Drama|Psychological,David Fincher,FILM
+Forrest Gump,1994,4.8,Drama|Romance,Robert Zemeckis,FILM
+The Dark Knight,2008,4.9,Action|Crime,Christopher Nolan,FILM
+Spirited Away,2001,4.8,Animation|Fantasy,Hayao Miyazaki,FILM
+Parasite,2019,4.9,Thriller|Drama,Bong Joon Ho,FILM
+Gladiator,2000,4.7,Action|Historical,Ridley Scott,FILM
+The Silence of the Lambs,1991,4.8,Thriller|Horror,Jonathan Demme,FILM
+Star Wars A New Hope,1977,4.7,Sci-Fi|Adventure,George Lucas,FILM
+Jurassic Park,1993,4.6,Sci-Fi|Adventure,Steven Spielberg,FILM
+Titanic,1997,4.6,Romance|Drama,James Cameron,FILM
+Alien,1979,4.7,Horror|Sci-Fi,Ridley Scott,FILM
+Back to the Future,1985,4.8,Sci-Fi|Comedy,Robert Zemeckis,FILM
+The Lion King,1994,4.8,Animation|Adventure,Roger Allers,FILM
+Saving Private Ryan,1998,4.8,War|Drama,Steven Spielberg,FILM
+Seven,1995,4.7,Crime|Mystery,David Fincher,FILM
+Whiplash,2014,4.9,Drama|Music,Damien Chazelle,FILM
+The Prestige,2006,4.8,Mystery|Sci-Fi,Christopher Nolan,FILM
+Avengers Endgame,2019,4.8,Action|Sci-Fi,Anthony Russo,FILM
+Mad Max Fury Road,2015,4.9,Action|Sci-Fi,George Miller,FILM
+Blade Runner 2049,2017,4.8,Sci-Fi|Mystery,Denis Villeneuve,FILM
+Dune Part One,2021,4.8,Sci-Fi|Adventure,Denis Villeneuve,FILM
+Oppenheimer,2023,4.9,Biography|Drama,Christopher Nolan,FILM
+The Dark Side of the Moon,1973,4.9,Rock|Progressive,Pink Floyd,ALBUM
+Abbey Road,1969,4.8,Rock|Pop,The Beatles,ALBUM
+St. Anger,2003,2.4,Metal,Metallica,ALBUM
+Lulu,2011,1.8,Rock|Avant-Garde,Lou Reed,ALBUM
+Raditude,2009,2.5,Rock|Pop,Weezer,ALBUM
+Revival,2017,2.8,Hip Hop,Eminem,ALBUM
+Father of All,2020,2.2,Punk|Rock,Green Day,ALBUM
+Speedin Bullet 2 Heaven,2015,1.9,Alternative|Grunge,Kid Cudi,ALBUM
+Philosophy of the World,1969,1.5,Avant-Garde|Outsider,The Shaggs,ALBUM
+Playing with Fire,2006,1.4,Pop,Kevin Federline,ALBUM
+Corey Feldmans Angelic 2 the Core,2016,1.2,Pop|Rock,Corey Feldman,ALBUM
+Summer in Paradise,1992,1.7,Pop|Rock,The Beach Boys,ALBUM
+Results May Vary,2003,2.1,Nu Metal,Limp Bizkit,ALBUM
+Thriller,1982,4.9,Pop|R&B,Michael Jackson,ALBUM
+Back in Black,1980,4.7,Hard Rock,AC/DC,ALBUM
+Rumours,1977,4.8,Rock|Pop,Fleetwood Mac,ALBUM
+Led Zeppelin IV,1971,4.8,Hard Rock,Led Zeppelin,ALBUM
+Nevermind,1991,4.8,Grunge|Alternative,Nirvana,ALBUM
+The Wall,1979,4.7,Rock|Progressive,Pink Floyd,ALBUM
+Purple Rain,1984,4.8,Pop|Rock,Prince,ALBUM
+Good Kid M.A.A.D City,2012,4.9,Hip Hop,Kendrick Lamar,ALBUM
+To Pimp a Butterfly,2015,5.0,Hip Hop|Jazz,Kendrick Lamar,ALBUM
+OK Computer,1997,4.9,Alternative|Rock,Radiohead,ALBUM
+Appetite for Destruction,1987,4.6,Hard Rock,Guns N Roses,ALBUM
+A Night at the Opera,1975,4.8,Rock|Progressive,Queen,ALBUM
+Hotel California,1976,4.7,Rock,Eagles,ALBUM
+Discovery,2001,4.9,Electronic|House,Daft Punk,ALBUM
+Illmatic,1994,5.0,Hip Hop,Nas,ALBUM
+My Beautiful Dark Twisted Fantasy,2010,4.9,Hip Hop,Kanye West,ALBUM
+American Idiot,2004,4.8,Punk|Rock,Green Day,ALBUM
+The Witcher 3 Wild Hunt,2015,4.9,RPG|Fantasy,,GAME
+Red Dead Redemption 2,2018,5.0,Action|Adventure,,GAME
+Superman 64,1999,1.0,Action|Adventure,,GAME
+Ride to Hell Retribution,2013,1.1,Action|Adventure,,GAME
+Big Rigs Over the Road Racing,2003,1.0,Racing,,GAME
+Gollum,2023,1.4,Action|Adventure,,GAME
+ET the Extra-Terrestrial,1982,1.2,Adventure,,GAME
+Aliens Colonial Marines,2013,2.2,Shooter|Sci-Fi,,GAME
+Duke Nukem Forever,2011,2.5,Shooter|Action,,GAME
+Sonic 06,2006,1.8,Platformer,,GAME
+Balan Wonderworld,2021,1.5,Platformer,,GAME
+Fallout 76,2018,2.8,RPG|Survival,,GAME
+Cyberpunk 2077,2020,3.5,RPG|Sci-Fi,,GAME
+Hades,2020,4.8,Roguelike|Action,,GAME
+Minecraft,2011,4.9,Sandbox|Survival,,GAME
+Grand Theft Auto V,2013,4.8,Action|Open World,,GAME
+Super Mario 64,1996,4.8,Platformer,,GAME
+The Legend of Zelda Ocarina of Time,1998,5.0,Adventure|RPG,,GAME
+Half-Life 2,2004,4.9,Shooter|Sci-Fi,,GAME
+Dark Souls,2011,4.8,RPG|Dark Fantasy,,GAME
+Bloodborne,2015,4.9,RPG|Dark Fantasy,,GAME
+Elden Ring,2022,5.0,Action|RPG,,GAME
+Baldurs Gate 3,2023,5.0,RPG|Fantasy,,GAME
